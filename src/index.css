@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", system-ui, -apple-system, sans-serif;
+  --color-alabaster: #F4F5F7;
+  --color-hairline: #E2E5EB;
+  --color-platinum: #ECEEF2;
+  --color-silver: #D1D5DB;
+  --color-muted: #6B7280;
+  --color-slate-ink: #374151;
+  --color-charcoal: #111827;
+  --color-graphite: #1F242D;
+  --color-matte-dark: #1C1F26;
+  --color-matte-dark-end: #2A2F3A;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Cairo", system-ui, -apple-system, sans-serif;
+    background-color: #F4F5F7;
+    color: #111827;
+    overflow-x: hidden;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+.classic-canvas-bg {
+  background-color: #F4F5F7;
+  background-image:
+    radial-gradient(ellipse 75% 45% at 50% 0%, rgba(255, 255, 255, 0.92) 0%, rgba(244, 245, 247, 0) 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.4) 0%, rgba(244, 245, 247, 0) 100%);
+}
+
+.gpu-layer {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+.editorial-card-shadow {
+  box-shadow:
+    0 16px 40px -12px rgba(17, 24, 39, 0.07),
+    0 2px 6px -1px rgba(17, 24, 39, 0.03);
+}
+
+.dark-matte-card {
+  background: linear-gradient(180deg, #1C1F26 0%, #2A2F3A 100%);
+  box-shadow:
+    0 22px 48px -16px rgba(17, 24, 39, 0.28),
+    0 4px 12px -2px rgba(17, 24, 39, 0.14);
+}
+
+.ambient-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 60% 50% at 85% 0%,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.02) 45%,
+    transparent 75%
+  );
+}
+
+/* Harmonized soft ambient backgrounds (Mode B fade-out & static resting canvas) */
+.ambient-tone-pearl {
+  background-color: #F5F6F8;
+  background-image:
+    radial-gradient(ellipse 80% 55% at 50% 0%, rgba(255, 255, 255, 0.96) 0%, rgba(244, 245, 247, 0) 72%),
+    radial-gradient(ellipse 65% 55% at 15% 100%, rgba(226, 232, 240, 0.42) 0%, transparent 70%),
+    linear-gradient(180deg, #F8F9FB 0%, #EEF1F5 100%);
+}
+
+.ambient-tone-cool-slate {
+  background-color: #EFF2F6;
+  background-image:
+    radial-gradient(ellipse 75% 50% at 80% 10%, rgba(255, 255, 255, 0.9) 0%, transparent 68%),
+    radial-gradient(ellipse 70% 60% at 18% 88%, rgba(203, 213, 225, 0.44) 0%, transparent 72%),
+    linear-gradient(160deg, #F6F8FB 0%, #E9EEF4 100%);
+}
+
+.ambient-tone-warm-stone {
+  background-color: #F3F2EF;
+  background-image:
+    radial-gradient(ellipse 75% 50% at 25% 5%, rgba(255, 255, 255, 0.94) 0%, transparent 68%),
+    radial-gradient(ellipse 65% 55% at 85% 95%, rgba(226, 224, 218, 0.48) 0%, transparent 70%),
+    linear-gradient(170deg, #F9F8F6 0%, #ECEBE7 100%);
+}
+
+.ambient-tone-silver-mist {
+  background-color: #F0F2F5;
+  background-image:
+    radial-gradient(ellipse 85% 55% at 50% 12%, rgba(255, 255, 255, 0.92) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 55% at 82% 85%, rgba(209, 213, 219, 0.45) 0%, transparent 70%),
+    linear-gradient(180deg, #F7F8FA 0%, #E7EBF0 100%);
+}
+
+.ambient-tone-graphite-veil {
+  background-color: #1A1D24;
+  background-image:
+    radial-gradient(ellipse 70% 55% at 50% 15%, rgba(55, 65, 81, 0.45) 0%, transparent 70%),
+    radial-gradient(ellipse 65% 50% at 85% 90%, rgba(17, 24, 39, 0.85) 0%, transparent 75%),
+    linear-gradient(180deg, #161920 0%, #232833 100%);
+}
+
+/* Crisp floating PNG-like readability over Mode A dimmed looping videos */
+.floating-text-halo {
+  text-shadow:
+    0 1px 12px rgba(255, 255, 255, 0.92),
+    0 0 24px rgba(248, 249, 250, 0.88);
+}
+
+.floating-veil-panel {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.48) 0%,
+    rgba(248, 249, 250, 0.34) 100%
+  );
+}
+
+
+@media print {
+  @page {
+    size: landscape;
+    margin: 0.45in;
+  }
+
+  html,
+  body {
+    background: #F4F5F7 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .print-slide-page {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .print-slide-page:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}
