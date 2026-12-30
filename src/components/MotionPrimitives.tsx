@@ -44,8 +44,8 @@ export const dockedCardStaggerContainer: Variants = {
   visible: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.085,
-      delayChildren: 0.65,
+      staggerChildren: 0.22,
+      delayChildren: 0.75,
     },
   },
   exit: {

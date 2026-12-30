@@ -453,7 +453,7 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
                 strokeLinecap="round"
                 initial={{ pathLength: 0, opacity: 0.35 }}
                 animate={{ pathLength: 1, opacity: 0.9 }}
-                transition={{ duration: 0.78, delay: 0.24, ease: TEXT_EASE }}
+                transition={{ duration: 1.15, delay: 0.65, ease: TEXT_EASE }}
               />
             </svg>
 
@@ -465,7 +465,7 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
                 aria-label={`المحطة ${station.ordinal}: ${station.title}`}
                 initial={{ scale: 0.6, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
-                transition={{ delay: 0.24 + idx * 0.08, ...HANDOVER_SPRING }}
+                transition={{ delay: 0.7 + idx * 0.22, ...HANDOVER_SPRING }}
                 whileHover={{ scale: 1.08 }}
                 className="relative z-10 flex h-12 w-12 items-center justify-center rounded-full border border-[#D1D5DB] bg-[#1F242D] text-xl font-black text-white shadow-sm ring-4 ring-[#F4F5F7]"
               >
