@@ -5,9 +5,9 @@ import { SLIDE_ICONS, type SlideIconKey } from '../data/slideIcons';
 
 export const HIGH_REFRESH_SPRING = {
   type: 'spring' as const,
-  stiffness: 85,
-  damping: 22,
-  mass: 1.15,
+  stiffness: 120,
+  damping: 32,
+  mass: 1,
   restDelta: 0.0005,
 };
 
