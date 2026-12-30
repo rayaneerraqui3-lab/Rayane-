@@ -427,7 +427,6 @@ export const SlideHeroIntro: React.FC<SlideHeroIntroProps> = React.memo(({
   return (
     <div className={`mx-auto flex w-full ${maxWidthClass} flex-1 items-center justify-center px-4 py-2 md:px-8`}>
       <motion.section
-        layoutId="main-stage-card"
         transition={MORPH_SPRING}
         className={`gpu-layer relative flex min-h-[460px] w-full flex-col items-center justify-center overflow-hidden rounded-[20px] px-7 py-10 text-center md:min-h-[540px] md:px-16 md:py-14 ${
           dark

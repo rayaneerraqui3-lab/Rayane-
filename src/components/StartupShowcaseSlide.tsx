@@ -120,7 +120,6 @@ export const StartupShowcaseSlide: React.FC<StartupShowcaseSlideProps> = React.m
         data-showcase-mode={isVideoStep ? 'video' : 'card'}
       >
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className="gpu-layer editorial-card-shadow flex min-h-[470px] w-full flex-col justify-between gap-5 rounded-[20px] border border-[#E2E5EB] bg-white p-6 md:min-h-[550px] md:p-9"
         >

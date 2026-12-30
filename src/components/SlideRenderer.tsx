@@ -116,7 +116,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
       <div className="mx-auto flex w-full max-w-[1320px] flex-1 flex-col justify-center gap-3.5 px-4 py-1 md:gap-4 md:px-8">
         {/* Top Classic Header (NO video plays on Conclusion until final click) */}
         <motion.div
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className="gpu-layer editorial-card-shadow relative overflow-hidden rounded-[20px] border border-[#E2E5EB] bg-white px-6 py-4 text-center md:px-10 md:py-5"
           data-testid="slide-19-finale"
@@ -301,7 +300,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1320px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className="gpu-layer dark-matte-card ambient-sheen relative flex min-h-[460px] w-full flex-col justify-center overflow-hidden rounded-[20px] border border-[#D1D5DB]/25 px-7 py-10 text-white md:min-h-[540px] md:px-16 md:py-16"
           data-testid="slide-01"
@@ -405,7 +403,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1320px] flex-1 flex-col justify-center gap-5 px-4 py-2 md:px-8">
         <motion.div
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className="dark-matte-card relative overflow-hidden rounded-[20px] border border-[#D1D5DB]/25 px-7 py-6 text-white md:px-10 md:py-7"
           data-testid="slide-02"
@@ -568,7 +565,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1140px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className={`editorial-card-shadow relative flex min-h-[460px] w-full flex-col justify-center overflow-hidden rounded-[20px] border border-[#E2E5EB] ${whiteCardSurface} p-8 md:min-h-[540px] md:p-14`}
           data-testid="slide-03"
@@ -633,7 +629,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1040px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className="editorial-card-shadow relative flex min-h-[460px] w-full flex-col justify-center overflow-hidden rounded-[20px] border border-[#E2E5EB] bg-white px-8 py-12 text-center md:min-h-[540px] md:px-16 md:py-16"
           data-testid="slide-04"
@@ -719,7 +714,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1140px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className={`editorial-card-shadow relative flex min-h-[460px] w-full flex-col justify-center overflow-hidden rounded-[20px] border border-[#E2E5EB] ${whiteCardSurface} p-8 md:min-h-[540px] md:p-14`}
           data-testid="slide-05"
@@ -817,7 +811,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
 
         {/* Transparent PNG-like Floating Content over MODE A Infinite Loop Video */}
         <motion.div
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className="floating-veil-panel rounded-[20px] border border-[#111827]/10 px-6 py-8 md:px-10 md:py-10"
         >
@@ -869,7 +862,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1140px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className={`editorial-card-shadow relative flex min-h-[450px] w-full flex-col justify-center rounded-[20px] border border-[#E2E5EB] ${whiteCardSurface} p-8 md:min-h-[520px] md:p-14`}
           data-testid="slide-07"
@@ -976,7 +968,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
         {/* Floating Transparent PNG-like Layout over Infinite Loop Video */}
         <div className="grid grid-cols-1 gap-6 md:grid-cols-12">
           <motion.article
-            layoutId="main-stage-card"
             transition={MORPH_SPRING}
             className="floating-veil-panel flex flex-col justify-center rounded-[20px] border border-[#111827]/12 p-7 md:col-span-7 md:p-10"
           >
@@ -1046,7 +1037,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1140px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className={`editorial-card-shadow flex min-h-[460px] w-full flex-col justify-center rounded-[20px] border border-[#E2E5EB] ${whiteCardSurface} p-8 md:min-h-[540px] md:p-14`}
           data-testid="slide-09"
@@ -1146,7 +1136,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
 
         {/* Floating Transparent PNG-like Content over MODE A Loop Video */}
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className="floating-veil-panel space-y-5 rounded-[20px] border border-[#111827]/10 p-6 md:p-9"
         >
@@ -1213,7 +1202,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1200px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className={`editorial-card-shadow flex min-h-[460px] w-full flex-col justify-center rounded-[20px] border border-[#E2E5EB] ${whiteCardSurface} p-7 md:min-h-[540px] md:p-12`}
           data-testid="slide-11"
@@ -1342,7 +1330,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
 
         {/* Floating Transparent PNG-like Layout over MODE A Infinite Loop Video */}
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className="floating-veil-panel rounded-[20px] border border-[#111827]/12 p-6 md:p-10"
         >
@@ -1408,7 +1395,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1120px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className={`editorial-card-shadow relative flex min-h-[460px] w-full flex-col justify-center overflow-hidden rounded-[20px] border border-[#E2E5EB] ${whiteCardSurface} px-8 py-12 md:min-h-[540px] md:px-16 md:py-16`}
           data-testid="slide-13"
@@ -1498,7 +1484,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1200px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className={`editorial-card-shadow flex min-h-[460px] w-full flex-col justify-center rounded-[20px] border border-[#E2E5EB] ${whiteCardSurface} p-8 md:min-h-[540px] md:p-12`}
           data-testid="slide-14"
@@ -1598,7 +1583,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1140px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className={`editorial-card-shadow flex min-h-[460px] w-full flex-col justify-center rounded-[20px] border border-[#E2E5EB] ${whiteCardSurface} p-8 md:min-h-[540px] md:p-14`}
           data-testid="slide-15"
@@ -1696,7 +1680,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
     return (
       <div className="mx-auto flex w-full max-w-[1200px] flex-1 items-center justify-center px-4 py-2 md:px-8">
         <motion.section
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className={`editorial-card-shadow flex min-h-[460px] w-full flex-col justify-center rounded-[20px] border border-[#E2E5EB] ${whiteCardSurface} p-7 md:min-h-[540px] md:p-11`}
           data-testid="slide-17"
@@ -1863,7 +1846,6 @@ export const SlideRenderer: React.FC<SlideRendererProps> = React.memo(({
 
           <ArrowBranchItem index={1}>
             <motion.div
-              layoutId="main-stage-card"
               transition={MORPH_SPRING}
               className="dark-matte-card ambient-sheen relative overflow-hidden rounded-[20px] border border-[#D1D5DB]/25 p-7 text-white md:p-10"
             >

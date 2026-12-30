@@ -39,7 +39,6 @@ export const ProminentVideoHeader: React.FC<ProminentVideoHeaderProps> = React.m
         data-testid="prominent-video-header"
       >
         <motion.div
-          layoutId="main-stage-card"
           transition={MORPH_SPRING}
           className={`gpu-layer flex flex-wrap items-center justify-between gap-3 rounded-[18px] border px-5 py-3.5 shadow-sm backdrop-blur-md ${
             dark
