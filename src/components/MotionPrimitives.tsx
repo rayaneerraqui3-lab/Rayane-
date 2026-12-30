@@ -5,10 +5,10 @@ import { SLIDE_ICONS, type SlideIconKey } from '../data/slideIcons';
 
 export const HIGH_REFRESH_SPRING = {
   type: 'spring' as const,
-  stiffness: 185,
-  damping: 26,
-  mass: 0.85,
-  restDelta: 0.001,
+  stiffness: 85,
+  damping: 22,
+  mass: 1.15,
+  restDelta: 0.0005,
 };
 
 export const MORPH_SPRING = HIGH_REFRESH_SPRING;
@@ -395,7 +395,7 @@ export const SlideSectionIcon: React.FC<SlideSectionIconProps> = React.memo(({
       transition={
         layoutId
           ? { layout: HERO_DOCK_SPRING, ...HERO_DOCK_SPRING }
-          : { duration: 0.3, delay, ease: TEXT_EASE }
+          : { duration: 0.8, delay, ease: TEXT_EASE }
       }
       className={`gpu-layer inline-flex shrink-0 items-center justify-center border ${boxSizeClass} ${surfaceClass} ${className}`}
       data-testid={isHero ? `hero-icon-${iconKey}` : `slide-icon-${iconKey}`}
