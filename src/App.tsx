@@ -306,14 +306,14 @@ export default function App() {
         setHandoverPhase('step4-dock-reveal');
         setSpotlightSpeakerId(null);
         setDisplayedSpeakerId(targetSpeaker);
-      }, 1180);
+      }, 2700);
 
       const tStep4RevealIntro = window.setTimeout(() => {
         setActiveStepIndex(target);
         setSlidePhase('intro');
         setShowSlideStage(true);
         setHandoverPhase('idle');
-      }, 1180 + SPEAKER_DOCK_LEAD_MS);
+      }, 2700 + SPEAKER_DOCK_LEAD_MS);
 
       timersRef.current.push(tStep2Drop, tStep3Spotlight, tStep4DockSpeaker, tStep4RevealIntro);
     },
