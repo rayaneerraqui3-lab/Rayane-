@@ -68,7 +68,7 @@ export const ProminentVideoHeader: React.FC<ProminentVideoHeaderProps> = React.m
               />
               <motion.h1
                 layout="position"
-                layoutId={`slide-title-${slideId}`}
+                
                 transition={HERO_DOCK_SPRING}
                 className={`text-balance text-lg font-black md:text-2xl ${
                   dark ? 'text-white' : 'text-[#111827]'

@@ -24,8 +24,8 @@ export const dockedContentContainer: Variants = {
   visible: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.075,
-      delayChildren: 0.26,
+      staggerChildren: 0.18,
+      delayChildren: 0.65,
     },
   },
   exit: {
@@ -45,7 +45,7 @@ export const dockedCardStaggerContainer: Variants = {
     opacity: 1,
     transition: {
       staggerChildren: 0.085,
-      delayChildren: 0.26,
+      delayChildren: 0.65,
     },
   },
   exit: {
@@ -64,7 +64,7 @@ export const rtlStaggerContainer: Variants = {
   visible: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.075,
+      staggerChildren: 0.18,
       delayChildren: 0.04,
     },
   },
@@ -465,7 +465,7 @@ export const SlideHeroIntro: React.FC<SlideHeroIntroProps> = React.memo(({
           <div className="flex flex-col items-center gap-2.5">
             <motion.h1
               layout="position"
-              layoutId={`slide-title-${slideId}`}
+              
               initial={{ opacity: 0, scale: 0.9, y: 18 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               transition={HERO_DOCK_SPRING}

@@ -16,7 +16,7 @@ interface ArrowRevealListProps {
  * arrowheads branching toward each revealed Arabic content item.
  */
 export const ArrowRevealList: React.FC<ArrowRevealListProps> = React.memo(
-  ({ children, variant = 'light', delay = 0.06, className = '' }) => {
+  ({ children, variant = 'light', delay = 0.35, className = '' }) => {
     const strokeClass = variant === 'dark' ? 'text-[#D1D5DB]/70' : 'text-[#374151]/75';
 
     return (
@@ -42,7 +42,7 @@ export const ArrowRevealList: React.FC<ArrowRevealListProps> = React.memo(
             vectorEffect="non-scaling-stroke"
             initial={{ pathLength: 0, opacity: 0.3 }}
             animate={{ pathLength: 1, opacity: 1 }}
-            transition={{ duration: 0.58, delay, ease: ARROW_EASE }}
+            transition={{ duration: 0.95, delay, ease: ARROW_EASE }}
           />
           {/* Subtle terminal downward tip */}
           <motion.path
@@ -98,7 +98,7 @@ export const ArrowBranchItem: React.FC<ArrowBranchItemProps> = React.memo(
             strokeLinecap="round"
             initial={{ pathLength: 0, opacity: 0 }}
             animate={{ pathLength: 1, opacity: 1 }}
-            transition={{ duration: 0.3, delay: itemDelay, ease: ARROW_EASE }}
+            transition={{ duration: 0.65, delay: itemDelay, ease: ARROW_EASE }}
           />
           <motion.path
             d="M8.5 4.2 L3.5 8 L8.5 11.8"
@@ -116,7 +116,7 @@ export const ArrowBranchItem: React.FC<ArrowBranchItemProps> = React.memo(
         <motion.div
           initial={{ opacity: 0, x: 18 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.38, delay: itemDelay + 0.05, ease: ARROW_EASE }}
+          transition={{ duration: 0.7, delay: itemDelay + 0.05, ease: ARROW_EASE }}
           className="gpu-layer"
         >
           {children}
@@ -139,7 +139,7 @@ interface HeaderDownArrowProps {
  * content area on compact or grid-based slides.
  */
 export const HeaderDownArrow: React.FC<HeaderDownArrowProps> = React.memo(
-  ({ variant = 'light', delay = 0.05, className = '' }) => {
+  ({ variant = 'light', delay = 0.35, className = '' }) => {
     const strokeClass = variant === 'dark' ? 'text-[#D1D5DB]/70' : 'text-[#374151]/70';
 
     return (
@@ -155,7 +155,7 @@ export const HeaderDownArrow: React.FC<HeaderDownArrowProps> = React.memo(
             strokeLinecap="round"
             initial={{ pathLength: 0, opacity: 0.3 }}
             animate={{ pathLength: 1, opacity: 1 }}
-            transition={{ duration: 0.34, delay, ease: ARROW_EASE }}
+            transition={{ duration: 0.7, delay, ease: ARROW_EASE }}
           />
           <motion.path
             d="M4.5 19.5 L9 25 L13.5 19.5"
