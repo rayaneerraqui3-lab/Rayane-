@@ -96,10 +96,10 @@ export const PlayerBar: React.FC<PlayerBarProps> = React.memo(({
               whileTap={canGoNext ? { scale: 0.97 } : undefined}
               aria-label="الشريحة التالية"
               title="التالي (Space أو سهم يسار)"
-              className="flex h-9 items-center gap-1.5 rounded-[11px] bg-[#1F242D] px-3.5 text-xs font-extrabold text-white transition-colors hover:bg-[#111827] disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F242D] sm:text-sm"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-transparent transition-opacity disabled:cursor-not-allowed disabled:opacity-20"
             >
-              <span className="whitespace-nowrap">{nextButtonLabel}</span>
-              <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+              <span className="sr-only">{nextButtonLabel}</span><span className="h-2.5 w-2.5 rounded-full bg-[#1F242D]/35 hover:bg-[#1F242D]/65" />
+              <ChevronLeft className="hidden" aria-hidden="true" />
             </motion.button>
 
             <div
